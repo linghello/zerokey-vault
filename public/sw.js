@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mixia-vault-v1';
+const CACHE_NAME = 'zerokey-vault-v1';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {

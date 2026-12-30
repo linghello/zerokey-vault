@@ -156,13 +156,13 @@ export const ImportBackupView: React.FC<ImportBackupViewProps> = ({
       try {
         const blob = await encryptJson(entries, exportPassphrase);
         const payload: EncryptedBackupPayload = {
-          app: 'mixia-vault',
+          app: 'zerokey-vault',
           version: 1,
           encrypted: true,
           exportedAt: new Date().toISOString(),
           ...blob,
         };
-        const result = await saveJsonFile(payload, `mixia-vault-encrypted-${dateStamp}.json`);
+        const result = await saveJsonFile(payload, `zerokey-vault-encrypted-${dateStamp}.json`);
         if (result !== 'cancelled') {
           onNotify(`已导出 AES-256-GCM 加密备份（${entries.length} 条）`);
           setExportPassphrase('');
@@ -172,14 +172,14 @@ export const ImportBackupView: React.FC<ImportBackupViewProps> = ({
       }
     } else {
       const payload: PlainBackupPayload = {
-        app: 'mixia-vault',
+        app: 'zerokey-vault',
         version: 1,
         encrypted: false,
         exportedAt: new Date().toISOString(),
         entries,
       };
       try {
-        const result = await saveJsonFile(payload, `mixia-vault-backup-${dateStamp}.json`);
+        const result = await saveJsonFile(payload, `zerokey-vault-backup-${dateStamp}.json`);
         if (result !== 'cancelled') {
           onNotify(`已导出双端通用 JSON 备份（${entries.length} 条）`);
         }
@@ -296,7 +296,7 @@ export const ImportBackupView: React.FC<ImportBackupViewProps> = ({
             <span>导出 JSON 备份文件</span>
           </h2>
           <p className="panel-card-desc">
-            当前共 {entries.length} 个账号条目。导出的 JSON 可直接导入 Windows 或安卓端「密匣」。
+            当前共 {entries.length} 个账号条目。导出的 JSON 可直接导入 Windows 或安卓端「零钥」。
           </p>
 
           <div className="toggle-chip-grid" style={{ marginBottom: 14 }}>
@@ -352,7 +352,7 @@ export const ImportBackupView: React.FC<ImportBackupViewProps> = ({
             <span>从 JSON 或浏览器 CSV 导入</span>
           </h2>
           <p className="panel-card-desc">
-            支持导入「密匣」明文 / AES-256 加密 JSON 文件，以及 Chrome / Edge 导出的 CSV 密码文件。
+            支持导入「零钥」明文 / AES-256 加密 JSON 文件，以及 Chrome / Edge 导出的 CSV 密码文件。
           </p>
 
           <div className="toggle-chip-grid" style={{ marginBottom: 14 }}>
@@ -446,7 +446,7 @@ export const ImportBackupView: React.FC<ImportBackupViewProps> = ({
             </label>
             <textarea
               className="form-textarea mono"
-              placeholder='粘贴导出的 JSON 内容，例如 {"app": "mixia-vault", "entries": [...]}'
+              placeholder='粘贴导出的 JSON 内容，例如 {"app": "zerokey-vault", "entries": [...]}'
               value={pasteJson}
               onChange={(e) => setPasteJson(e.target.value)}
             />

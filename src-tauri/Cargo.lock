@@ -1852,17 +1852,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "mixia-vault"
-version = "1.0.0"
-dependencies = [
- "rfd",
- "serde",
- "serde_json",
- "tauri",
- "tauri-build",
-]
-
-[[package]]
 name = "muda"
 version = "0.22.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4553,6 +4542,17 @@ dependencies = [
  "quote",
  "syn 3.0.12",
  "synstructure",
+]
+
+[[package]]
+name = "zerokey-vault"
+version = "1.0.0"
+dependencies = [
+ "rfd",
+ "serde",
+ "serde_json",
+ "tauri",
+ "tauri-build",
 ]
 
 [[package]]

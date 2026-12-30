@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "密匣",
+  "productName": "零钥",
   "version": "1.0.0",
-  "identifier": "com.mixia.vault",
+  "identifier": "com.zerokey.vault",
   "build": {
     "frontendDist": "../dist"
   },
@@ -10,7 +10,7 @@
     "withGlobalTauri": true,
     "windows": [
       {
-        "title": "密匣 · 本地密码库",
+        "title": "零钥 · 本地密码库",
         "width": 1280,
         "height": 820,
         "minWidth": 900,

@@ -1,6 +1,6 @@
 {
-  "name": "密匣 · 本地密码库",
-  "short_name": "密匣",
+  "name": "零钥 · 本地密码库",
+  "short_name": "零钥",
   "description": "纯本地离线密码生成器与加密密码管理器，支持 8-64 位强密码与 JSON 双端同步",
   "start_url": "./",
   "display": "standalone",

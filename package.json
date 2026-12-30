@@ -1,8 +1,8 @@
 {
-  "name": "mixia-vault",
+  "name": "zerokey-vault",
   "version": "1.0.0",
   "private": true,
-  "description": "密匣 · 本地密码库 — 纯本地离线强密码生成器与密码管理器",
+  "description": "零钥 · 本地密码库 — 纯本地离线强密码生成器与加密密码管理器",
   "type": "module",
   "scripts": {
     "dev": "vite --port 5173 --strictPort",

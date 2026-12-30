@@ -34,7 +34,7 @@ export const LockScreen: React.FC<LockScreenProps> = ({ onUnlock }) => {
             </svg>
           </div>
           <div>
-            <div className="brand-title">密匣</div>
+            <div className="brand-title">零钥</div>
             <div className="brand-subtitle">AES-256-GCM 本地加密密码库已锁定</div>
           </div>
         </div>

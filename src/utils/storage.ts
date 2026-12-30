@@ -1,9 +1,9 @@
 import { VaultEntry, VaultSettings } from '../types';
 import { decryptJson, EncryptedBlob, encryptJson } from './crypto';
 
-const STORAGE_ENTRIES_KEY = 'mixia_vault_entries_v1';
-const STORAGE_ENCRYPTED_KEY = 'mixia_vault_encrypted_v1';
-const STORAGE_SETTINGS_KEY = 'mixia_vault_settings_v1';
+const STORAGE_ENTRIES_KEY = 'zerokey_vault_entries_v1';
+const STORAGE_ENCRYPTED_KEY = 'zerokey_vault_encrypted_v1';
+const STORAGE_SETTINGS_KEY = 'zerokey_vault_settings_v1';
 
 export const DEFAULT_SETTINGS: VaultSettings = {
   theme: 'dark',
@@ -39,7 +39,7 @@ export function createSeedEntries(): VaultEntry[] {
     {
       id: 'seed-steam',
       title: 'Steam',
-      username: 'mixa_2019',
+      username: 'zerokey_2019',
       // Intentionally weak password so Security Audit shows 01 待处理, matching reference screenshot
       password: 'steam123',
       url: 'https://store.steampowered.com',
@@ -54,7 +54,7 @@ export function createSeedEntries(): VaultEntry[] {
     {
       id: 'seed-figma',
       title: 'Figma',
-      username: 'mixa@outlook.com',
+      username: 'demo@zerokey.local',
       password: 'Fg#8vN2$kQ7!wZ4@mR9p',
       url: 'https://www.figma.com',
       category: '设计',
@@ -68,7 +68,7 @@ export function createSeedEntries(): VaultEntry[] {
     {
       id: 'seed-notion',
       title: 'Notion',
-      username: 'mixa@outlook.com',
+      username: 'demo@zerokey.local',
       password: 'Nt$6xL9#cV3%hB8&jK2q',
       url: 'https://www.notion.so',
       category: '工作',
@@ -96,7 +96,7 @@ export function createSeedEntries(): VaultEntry[] {
     {
       id: 'seed-github',
       title: 'GitHub',
-      username: 'dev@mixa.io',
+      username: 'dev@zerokey.dev',
       password: 'Gh@9zX3!vM6#qW8$tY5k',
       url: 'https://github.com',
       category: '工作',
@@ -186,5 +186,5 @@ export function generateId(): string {
   if (typeof window !== 'undefined' && window.crypto?.randomUUID) {
     return window.crypto.randomUUID();
   }
-  return `mx-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+  return `zk-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
 }

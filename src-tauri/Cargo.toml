@@ -1,12 +1,12 @@
 [package]
-name = "mixia-vault"
+name = "zerokey-vault"
 version = "1.0.0"
-description = "密匣 · 本地密码库"
-authors = ["Mixia"]
+description = "零钥 · 本地密码库"
+authors = ["ZeroKey"]
 edition = "2021"
 
 [[bin]]
-name = "mixia-vault"
+name = "zerokey-vault"
 path = "src/main.rs"
 
 [build-dependencies]

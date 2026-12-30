@@ -5,7 +5,7 @@ use std::fs;
 #[tauri::command]
 fn save_backup_file(filename: String, content: String) -> Result<Option<String>, String> {
     let dialog = rfd::FileDialog::new()
-        .set_title("导出密匣 JSON 备份文件")
+        .set_title("导出零钥 JSON 备份文件")
         .set_file_name(&filename)
         .add_filter("JSON 备份文件", &["json"]);
 
@@ -22,5 +22,5 @@ fn main() {
     tauri::Builder::default()
         .invoke_handler(tauri::generate_handler![save_backup_file])
         .run(tauri::generate_context!())
-        .expect("启动密匣本地密码库失败");
+        .expect("启动零钥本地密码库失败");
 }

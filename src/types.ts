@@ -77,7 +77,7 @@ export interface VaultSettings {
 }
 
 export interface PlainBackupPayload {
-  app: 'mixia-vault';
+  app: 'zerokey-vault';
   version: 1;
   encrypted: false;
   exportedAt: string;
@@ -85,7 +85,7 @@ export interface PlainBackupPayload {
 }
 
 export interface EncryptedBackupPayload {
-  app: 'mixia-vault';
+  app: 'zerokey-vault';
   version: 1;
   encrypted: true;
   exportedAt: string;

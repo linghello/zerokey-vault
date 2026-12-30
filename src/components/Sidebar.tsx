@@ -69,7 +69,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               </svg>
             </div>
             <div>
-              <div className="brand-title">密匣</div>
+              <div className="brand-title">零钥</div>
               <div className="brand-subtitle">本地密码库</div>
             </div>
           </div>
