@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Default capability for Mixia Vault main window",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
